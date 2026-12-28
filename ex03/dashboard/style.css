@@ -1,0 +1,274 @@
+/* ============================================================
+   style.css — Personal AI Toolkit Dashboard (Agentic 4x0)
+   ============================================================ */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --header-bg: #0f172a;
+    --ink: #0f172a;
+    --ink-muted: #475569;
+    --ink-subtle: #64748b;
+    --border: #e2e8f0;
+    --accent: #10b981;
+    --accent-dark: #047857;
+    --accent-soft: #ecfdf5;
+    --tag-bg: #f1f5f9;
+    --tag-text: #334155;
+    --radius: 12px;
+    --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --font-sans: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-mono: "Cascadia Code", Consolas, "Courier New", monospace;
+    --max-width: 1120px;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.site-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    padding: 3.4rem 1.5rem 3rem;
+    border-bottom: 4px solid var(--accent);
+}
+
+.header-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.owner-name {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.65rem;
+}
+
+.dashboard-title {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+}
+
+.tagline {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    color: #cbd5e1;
+}
+
+/* Main container */
+.container {
+    flex: 1;
+    max-width: var(--max-width);
+    width: 100%;
+    margin: 2.75rem auto 3.5rem;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.section-header {
+    margin-bottom: 1.25rem;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--ink);
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+    margin-bottom: 0.4rem;
+}
+
+.section-subtitle {
+    font-size: 0.92rem;
+    color: var(--ink-subtle);
+}
+
+.section-subtitle code {
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    background: var(--tag-bg);
+    color: var(--ink);
+    padding: 0.12rem 0.38rem;
+    border-radius: 5px;
+}
+
+/* SKILLS.md Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.1rem;
+}
+
+.skill-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.2rem 1.3rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.personal-card {
+    border-color: #a7f3d0;
+    background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.skill-badge {
+    align-self: flex-start;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+}
+
+.personal-badge {
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+}
+
+.skill-name {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.skill-desc {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    line-height: 1.55;
+}
+
+/* Tool Cards Grid */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.tool-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 1.5rem 1.6rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.tool-header {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+}
+
+.tool-number {
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--header-bg);
+    color: var(--accent);
+    padding: 0.22rem 0.6rem;
+    border-radius: 6px;
+}
+
+.tool-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.tool-description {
+    font-size: 0.9rem;
+    color: var(--ink-muted);
+}
+
+.tool-output {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.1rem 1.2rem;
+    font-size: 0.9rem;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.tool-output p {
+    line-height: 1.55;
+}
+
+.empty-state {
+    color: var(--ink-subtle);
+    font-style: italic;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 0.8rem;
+    color: var(--ink-subtle);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 2.5rem 1.1rem 2.2rem;
+    }
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    .tool-card {
+        padding: 1.2rem;
+    }
+}

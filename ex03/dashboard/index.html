@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal AI Toolkit — Mohammad Khair Jaradat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="owner-name">Mohammad Khair Jaradat &middot; 42 Irbid</p>
+            <h1 class="dashboard-title">Personal AI Toolkit</h1>
+            <p class="tagline">Two focused AI agents that simplify dense technical notes before I code and sharpen my pitch before every 42 peer evaluation.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="panel-section">
+            <div class="section-header">
+                <h2 class="section-title">My SKILLS.md Collection</h2>
+                <p class="section-subtitle">Six prompt specifications built across the Agentic week &mdash; from fictional newsroom desks to my own daily workflow.</p>
+            </div>
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <span class="skill-badge">0x0 &middot; Journalist</span>
+                    <h3 class="skill-name">GrangerBuster</h3>
+                    <p class="skill-desc">Esports, AI, and gaming-tech persona for MetaPulse Daily writing serious and satirical articles.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-badge">1x0 &middot; HR Recruiter</span>
+                    <h3 class="skill-name">ATS Summary Rules</h3>
+                    <p class="skill-desc">Consistent labeled and plain-prose candidate summaries with strict handling for incomplete profiles.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-badge">2x0 &middot; Communications</span>
+                    <h3 class="skill-name">Two Minds, One Voice</h3>
+                    <p class="skill-desc">Combines journalist voice and HR structure with an explicit hierarchy rule for English and Arabic job postings.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-badge">3x0 &middot; Sales</span>
+                    <h3 class="skill-name">Grounded Outreach</h3>
+                    <p class="skill-desc">Reads real client profiles from a file, never invents details, and acknowledges outdated CRM notes naturally.</p>
+                </article>
+
+                <article class="skill-card personal-card">
+                    <span class="skill-badge personal-badge">4x0 &middot; task_01.md</span>
+                    <h3 class="skill-name">42 Peer-Eval Defense Coach</h3>
+                    <p class="skill-desc">Turns project notes into a 2-sentence elevator pitch, key concepts, and likely evaluator questions.</p>
+                </article>
+
+                <article class="skill-card personal-card">
+                    <span class="skill-badge personal-badge">4x0 &middot; task_02.md</span>
+                    <h3 class="skill-name">Tech Concept &amp; Notes Simplifier</h3>
+                    <p class="skill-desc">Distills dense AI and Python notes into 4 plain takeaways, an everyday analogy, and a quick self-check.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="panel-section">
+            <div class="section-header">
+                <h2 class="section-title">My Tools</h2>
+                <p class="section-subtitle">Run <code>python tool_01.py</code> or <code>python tool_02.py</code> inside <code>ex03/</code> to replace these cards with fresh AI output.</p>
+            </div>
+            <div class="tools-grid">
+
+                <article class="tool-card" id="tool-01">
+                    <div class="tool-header">
+                        <span class="tool-number">Tool 01</span>
+                        <h3 class="tool-name">42 Peer-Eval Defense Coach</h3>
+                    </div>
+                    <p class="tool-description">Enter a project name and short summary to generate a speakable defense pitch, 3 key talking points, and 3 likely evaluator questions.</p>
+                    <div class="tool-output">
+                        <!-- TOOL_01_OUTPUT_START -->
+                        <p>Elevator Pitch:</p>
+                        <p>In Agentic 3x0, I built an automated sales outreach script that reads real client profiles from clients.txt and generates personalized emails without inventing facts. It displays both the original emails and a second version that politely handles outdated CRM data side by side in index.html.</p>
+                        <p>Key Concepts to Highlight:</p>
+                        <p>- Grounding: feeding real profile data through {client_profile} stops generic spam-like output.</p>
+                        <p>- Anti-hallucination rule: explicit system prompt rules stop the model from making up stats or past decisions.</p>
+                        <p>- Side-by-side HTML generation: two placeholders and two generate_html calls let reviewers compare both versions directly.</p>
+                        <p>Likely Evaluator Questions:</p>
+                        <p>1. Why use clients.txt instead of pasting profiles into the prompt? Answer hint: Separating data from instructions makes one prompt template reusable across any number of prospects.</p>
+                        <p>2. How did you handle Client 3 with unknown fields? Answer hint: I told the model to greet politely and acknowledge missing details naturally rather than guessing.</p>
+                        <p>3. Why avoid disclaimer phrasing for outdated data? Answer hint: A light check-in sounds like a thoughtful human rep, whereas a disclaimer feels robotic.</p>
+                        <!-- TOOL_01_OUTPUT_END -->
+                    </div>
+                </article>
+
+                <article class="tool-card" id="tool-02">
+                    <div class="tool-header">
+                        <span class="tool-number">Tool 02</span>
+                        <h3 class="tool-name">Tech Concept &amp; Notes Simplifier</h3>
+                    </div>
+                    <p class="tool-description">Paste a topic and messy study notes to get a crisp study card with a plain-English summary, 4 takeaways, an analogy, and a self-check.</p>
+                    <div class="tool-output">
+                        <!-- TOOL_02_OUTPUT_START -->
+                        <p>Grounding vs Hallucination:</p>
+                        <p>Hallucination happens when an AI model guesses missing facts and writes them down with full confidence. Grounding fixes that by giving the model real, verified data inside the prompt before it answers.</p>
+                        <p>Key Takeaways:</p>
+                        <p>- LLMs predict likely words from patterns; they do not automatically know your private facts.</p>
+                        <p>- Hallucinations look believable, which makes them risky in real workflows.</p>
+                        <p>- Grounding feeds external data (like clients.txt) directly into the prompt context.</p>
+                        <p>- RAG is simply an automated way to search and inject the right context before calling the model.</p>
+                        <p>Everyday Analogy:</p>
+                        <p>Think of grounding like an open-book exam: answering from the textbook in front of you is grounding, while guessing a date from fuzzy memory is hallucination.</p>
+                        <p>Self-Check:</p>
+                        <p>If your prompt asks about a prospect whose company name is missing from clients.txt, what should your system prompt tell the model to do?</p>
+                        <!-- TOOL_02_OUTPUT_END -->
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 4x0 &mdash; Make It Yours &mdash; Discovery Piscine AI &middot; 42 Irbid</p>
+    </footer>
+
+</body>
+</html>
